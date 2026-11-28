@@ -4,6 +4,7 @@
   inputs.nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
 
   outputs = { self, nixpkgs }: {
+    skill = ./skill;
     nixosModules.default = import ./home-assistant-nixos.nix;
     homeManagerModules = {
       default = import ./home-assistant-home-manager.nix;

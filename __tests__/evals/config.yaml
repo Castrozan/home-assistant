@@ -1,0 +1,13 @@
+projeto: home-assistant
+casos:
+  - __tests__/evals/home-assistant.yaml
+descoberta:
+  instrucoes:
+    - skill/SKILL.md
+sujeito:
+  cliente: codex
+modelo_padrao:
+  codex: gpt-6.1-sol
+juiz:
+  cliente: codex
+  modelo: gpt-6-luna
