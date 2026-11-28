@@ -1,6 +1,11 @@
 {
   "name": "home-assistant",
-  "owner": { "name": "Castrozan" },
+  "metadata": {
+    "description": "Home Assistant controls and device recovery guidance."
+  },
+  "owner": {
+    "name": "Castrozan"
+  },
   "plugins": [
     {
       "name": "home-assistant",
