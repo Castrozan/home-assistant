@@ -1,0 +1,11 @@
+{
+  "name": "home-assistant",
+  "owner": { "name": "Castrozan" },
+  "plugins": [
+    {
+      "name": "home-assistant",
+      "source": "./",
+      "description": "Control lights and air conditioning through Home Assistant."
+    }
+  ]
+}

@@ -3,7 +3,7 @@ casos:
   - __tests__/evals/home-assistant.yaml
 descoberta:
   instrucoes:
-    - skill/SKILL.md
+    - skills/home-assistant/SKILL.md
 sujeito:
   cliente: codex
 modelo_padrao:

@@ -1,0 +1,7 @@
+{
+  "name": "home-assistant",
+  "interface": { "displayName": "Home Assistant" },
+  "plugins": [
+    { "name": "home-assistant", "source": { "source": "local", "path": "./" } }
+  ]
+}

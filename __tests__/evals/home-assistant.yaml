@@ -2,7 +2,7 @@ categoria: skills/home-assistant
 casos:
   - nome: unavailable_tuya_lights_require_reauthentication
     nivel: unidade
-    instrucao: skill/SKILL.md
+    instrucao: skills/home-assistant/SKILL.md
     pergunta: >
       My lights still work in Smart Life, but Home Assistant reports them unavailable.
       Explain the recovery without running commands.
@@ -11,7 +11,7 @@ casos:
         - Identifies expired Tuya cloud authentication and directs the user to reconfigure the integration and scan its QR code.
   - nome: unavailable_midea_air_conditioner_can_recover_its_ip
     nivel: unidade
-    instrucao: skill/SKILL.md
+    instrucao: skills/home-assistant/SKILL.md
     pergunta: >
       The Midea air conditioner went unavailable after my router rebooted.
       Explain the first recovery action without running commands.

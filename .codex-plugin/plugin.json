@@ -1,0 +1,9 @@
+{
+  "name": "home-assistant",
+  "version": "0.1.0",
+  "description": "Home Assistant light and air conditioner controls, with Tuya and Midea recovery guidance.",
+  "author": { "name": "Castrozan", "url": "https://github.com/Castrozan" },
+  "repository": "https://github.com/Castrozan/home-assistant",
+  "skills": "./skills/",
+  "interface": { "displayName": "Home Assistant" }
+}
