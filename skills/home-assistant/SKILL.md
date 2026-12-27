@@ -5,8 +5,8 @@ description: Control home lights and air conditioning; fix Tuya or Midea outages
 
 ### Commands
 
-`ha-light` and `ha-ac` print usage without arguments. Lights have color temperature only. A service call returning an
-empty body worked. New scenes must exist in the Tuya or Smart Life app first.
+`ha-light` and `ha-ac` print usage without arguments. Lights have color temperature only. New scenes must exist in the
+Tuya or Smart Life app first.
 
 ### Recovery
 
